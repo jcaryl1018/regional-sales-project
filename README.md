@@ -1,7 +1,6 @@
 # regional-sales-project
 
 
-```markdown
 # Regional Sales Performance Analysis
 
 ## Overview
